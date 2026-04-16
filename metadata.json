@@ -1,0 +1,19 @@
+{
+  "pub_key": "BLS_VER_KEY~Dt9SAPA_w9z2aD-KkasZz6rTU7BJvZ6TV05Oub-NXAoo4CmCgzALYq7no_gYPd_KwLLpnVl65GYq05No2IvpHyXfjb2hFyhIFsVFysF20Q4twawtFXUoc83wrKbd6zEbxxUzXRlc7pGsReVlkmax7xfhyD82MiDjls8MtsK0XQHl",
+  "name": "Natsai",
+  "description": "Independent validator and infrastructure operator",
+  "company_name": "Natsai",
+  "company_website": "https://natsai.xyz/",
+  "client_version": "v1.0.0",
+  "icon": {
+    "14x14": {
+      "@1x": "https://raw.githubusercontent.com/natsaixyz/espresso-metadata/refs/heads/main/natsai_logo_14.png",
+      "@2x": "https://raw.githubusercontent.com/natsaixyz/espresso-metadata/refs/heads/main/natsai_logo_42.png"
+    },
+    "24x24": {
+      "@1x": "https://raw.githubusercontent.com/natsaixyz/espresso-metadata/refs/heads/main/natsai_logo_24.png",
+      "@2x": "https://raw.githubusercontent.com/natsaixyz/espresso-metadata/refs/heads/main/natsai_logo_48.png",
+      "@3x": "https://raw.githubusercontent.com/natsaixyz/espresso-metadata/refs/heads/main/natsai_logo_72.png"
+    }
+  }
+}
